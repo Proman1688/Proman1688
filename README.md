@@ -4,7 +4,7 @@ Systems & Computing Engineering student at Universidad Tecnológica de Pereira (
 starting a **double-degree MSc in Computer Science at École des Mines de Saint-Étienne (France)**
 in September 2026.
 
--  2.5 years building healthcare data pipelines at PartnerHelper & DoctorHelper® —
+-  2.5 years building healthcare data pipelines at PartnerHelper & DoctorHelper® |
   Azure Synapse, Azure Data Factory, Python (Pandas/NumPy), HL7 & FHIR interoperability
 -  AI trainer at Outlier: writing expert coding solutions that outperform frontier LLMs
   and evaluating model outputs for training pipelines
